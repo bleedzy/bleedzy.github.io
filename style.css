@@ -15,7 +15,7 @@ section {
 #profil {
     background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 100%);
     color: white;
-    padding: 100px 0;
+    padding: 110px 0 100px 0;
     text-align: center;
 }
 
@@ -114,6 +114,11 @@ section {
     transform: translateY(-3px);
 }
 
+/* Warna khas oranye-merah untuk CodeIgniter 3 */
+.badge-ci3 {
+    background-color: #ee4623;
+}
+
 .project-card {
     border: none;
     border-radius: 12px;
@@ -125,11 +130,43 @@ section {
 
 .project-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+.project-img-wrapper {
+    overflow: hidden;
+    cursor: pointer;
 }
 
 .project-card .card-img-top {
     height: 200px;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.project-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.project-title-link {
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.project-title-link:hover {
+    color: #0d6efd;
+}
+
+.github-icon-btn {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-preview-img {
+    max-height: 320px;
     object-fit: cover;
 }
 

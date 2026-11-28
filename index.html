@@ -5,24 +5,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portofolio | Firsta Adi Widjaya</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
-    <link rel="stylesheet" href="style.css">
-
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body data-bs-spy="scroll" data-bs-target="#navbar-example" tabindex="0">
+    <!-- NAVBAR -->
     <nav id="navbar-example" class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
         <div class="container">
             <a class="navbar-brand fw-bold text-primary" href="#">FAW</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a class="nav-link" href="#profil">Profil</a>
+                        <a class="nav-link" href="#profil">Profile</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#journey">Journey</a>
@@ -34,33 +36,40 @@
                         <a class="nav-link" href="#project">Project</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#kontak">Kontak</a>
+                        <a class="nav-link" href="#contact">Contact</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
+    <!-- HERO / PROFIL -->
     <section id="profil">
         <div class="container">
             <img src="images/user.jpeg" alt="Firsta Adi Widjaya" class="profile-img" />
             <h1 class="display-4 fw-bold">Firsta Adi Widjaya</h1>
             <p class="hero-tagline">
-                Mahasiswa Informatika | Software Developer | Fotografi Antusias
+                Mahasiswa Informatika | Software Developer | Antusias Fotografi & Videografi
             </p>
             <p class="hero-bio">
-                Halo! Saya seorang pengembang perangkat lunak yang antusias dalam
-                membangun aplikasi web modern. Berbekal pengalaman di dunia pendidikan
-                dan praktik industri, saya selalu bersemangat untuk mengeksplorasi
-                teknologi baru, menyelesaikan masalah, dan menciptakan karya visual
-                yang menarik.
+                Halo! Saya seorang pengembang perangkat lunak yang berfokus pada
+                pembangunan aplikasi web fungsional dan sistem informasi. Berbekal
+                pengalaman di dunia pendidikan dan praktik industri, saya selalu
+                bersemangat mengeksplorasi teknologi baru, menyelesaikan masalah, dan
+                menciptakan karya visual yang menarik.
             </p>
-            <a href="#kontak" class="btn btn-light btn-lg text-primary fw-bold rounded-pill px-5 py-3 shadow">
-                Mari Berkolaborasi <i class="bi bi-arrow-right ms-2"></i>
-            </a>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#project" class="btn btn-light btn-lg text-primary fw-bold rounded-pill px-4 py-3 shadow">
+                    Lihat Project <i class="bi bi-folder2-open ms-2"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline-light btn-lg fw-bold rounded-pill px-4 py-3">
+                    Mari Berkolaborasi <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+            </div>
         </div>
     </section>
 
+    <!-- JOURNEY -->
     <section id="journey" class="py-5">
         <div class="container py-5">
             <div class="text-center mb-5">
@@ -82,16 +91,6 @@
                 </div>
 
                 <div class="timeline-item">
-                    <div class="timeline-date">Lulus 2025</div>
-                    <h4 class="fw-bold text-primary">SMKN 2 Karanganyar</h4>
-                    <h6 class="text-muted mb-3">Rekayasa Perangkat Lunak (RPL)</h6>
-                    <p class="mb-0">
-                        Mempelajari dasar-dasar pemrograman, basis data, pemodelan sistem,
-                        serta praktik pengembangan aplikasi berbasis web dan desktop.
-                    </p>
-                </div>
-
-                <div class="timeline-item">
                     <div class="timeline-date">Praktik Kerja Lapangan (PKL)</div>
                     <h4 class="fw-bold text-primary">
                         Pengembangan Web Budaya & Demografi
@@ -103,129 +102,287 @@
                         melalui platform digital.
                     </p>
                 </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">Lulus 2025</div>
+                    <h4 class="fw-bold text-primary">SMKN 2 Karanganyar</h4>
+                    <h6 class="text-muted mb-3">Rekayasa Perangkat Lunak (RPL)</h6>
+                    <p class="mb-0">
+                        Mempelajari dasar-dasar pemrograman, basis data, pemodelan sistem,
+                        serta praktik pengembangan aplikasi berbasis web dan desktop.
+                    </p>
+                </div>
             </div>
         </div>
     </section>
 
+    <!-- SKILLS -->
     <section id="skills" class="py-5 bg-white">
         <div class="container py-5 text-center">
             <h2 class="section-title mb-5">Keahlian & Tools</h2>
 
-            <div class="d-flex flex-wrap justify-content-center">
-                <span class="badge bg-primary rounded-pill skill-badge text-white">
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <span class="badge bg-primary rounded-pill skill-badge text-white px-4 py-3 fs-6">
                     <i class="bi bi-filetype-php me-1"></i> PHP Native
                 </span>
-                <span class="badge bg-danger rounded-pill skill-badge text-white">
+                <span class="badge rounded-pill skill-badge text-white px-4 py-3 fs-6 badge-ci3"
+                    style="background-color: #ee4623;">
+                    <i class="bi bi-code-slash me-1"></i> CodeIgniter 3
+                </span>
+                <span class="badge bg-danger rounded-pill skill-badge text-white px-4 py-3 fs-6">
                     <i class="bi bi-fire me-1"></i> Laravel 11
                 </span>
-                <span class="badge bg-info rounded-pill skill-badge text-dark">
+                <span class="badge bg-info rounded-pill skill-badge text-dark px-4 py-3 fs-6">
                     <i class="bi bi-database me-1"></i> MySQL
                 </span>
-                <span class="badge bg-success rounded-pill skill-badge text-white">
+                <span class="badge bg-success rounded-pill skill-badge text-white px-4 py-3 fs-6">
                     <i class="bi bi-hexagon me-1"></i> Node.js & Vite
                 </span>
-                <span class="badge bg-warning rounded-pill skill-badge text-dark">
+                <span class="badge bg-warning rounded-pill skill-badge text-dark px-4 py-3 fs-6">
                     <i class="bi bi-filetype-html me-1"></i> HTML/CSS (Bootstrap)
                 </span>
-                <span class="badge bg-dark rounded-pill skill-badge text-white">
+                <span class="badge bg-dark rounded-pill skill-badge text-white px-4 py-3 fs-6">
+                    <i class="bi bi-git me-1"></i> Git & GitHub
+                </span>
+                <span class="badge bg-dark rounded-pill skill-badge text-white px-4 py-3 fs-6">
                     <i class="bi bi-ubuntu me-1"></i> Linux Mint OS
                 </span>
-                <span class="badge bg-secondary rounded-pill skill-badge text-white">
+                <span class="badge bg-secondary rounded-pill skill-badge text-white px-4 py-3 fs-6">
                     <i class="bi bi-camera me-1"></i> Photography & Videography
                 </span>
             </div>
         </div>
     </section>
 
-    <!-- <section id="project" class="py-5">
+    <!-- PROJECT -->
+    <section id="project" class="py-5">
         <div class="container py-5">
-            <div class="text-center mb-5">
-                <h2 class="section-title">Proyek Terbaru</h2>
+            <div class="text-center mb-4">
+                <h2 class="section-title mb-2">Proyek Terbaru</h2>
+                <p class="text-muted mx-auto" style="max-width: 600px;">
+                    Klik pada kartu proyek untuk melihat studi kasus, fitur utama, dan tautan repositori GitHub.
+                </p>
             </div>
 
-            <div class="row g-4">
+            <div class="row g-4 mt-2 justify-content-center">
+                <!-- PROJECT 1: PERPUSTAKAAN DIGITAL -->
                 <div class="col-md-6 col-lg-4">
                     <div class="card project-card h-100 shadow-sm">
-                        <img src="https://placehold.co/400x250/0d6efd/white?text=Pariwisata" class="card-img-top"
-                            alt="Sistem Informasi Pariwisata & Budaya" />
+                        <div class="project-img-wrapper" onclick="openProjectModal('perpustakaan')">
+                            <img src="https://placehold.co/600x360/0d6efd/white?text=Perpustakaan+Digital"
+                                class="card-img-top" alt="Perpustakaan Digital" />
+                        </div>
                         <div class="card-body d-flex flex-column">
-                            <h5 class="card-title fw-bold">
-                                Sistem Informasi Pariwisata & Budaya
+                            <small class="text-primary fw-semibold mb-1">Web Information System</small>
+                            <h5 class="card-title fw-bold project-title-link"
+                                onclick="openProjectModal('perpustakaan')">
+                                Perpustakaan Digital
                             </h5>
-                            <p class="card-text text-muted flex-grow-1">
-                                Platform interaktif untuk mempromosikan destinasi wisata dan
-                                kekayaan budaya lokal dengan antarmuka yang modern.
+                            <p class="card-text text-muted small flex-grow-1">
+                                Aplikasi perpustakaan berbasis web dengan fitur registrasi anggota, katalog buku &
+                                kategori, koleksi pribadi, serta transaksi peminjaman.
                             </p>
-                            <div class="mt-3">
-                                <span class="badge border text-dark me-1">Laravel 11</span>
-                                <span class="badge border text-dark">MySQL</span>
+                            <div class="mt-2 mb-3">
+                                <span class="badge border text-dark me-1">CodeIgniter 3</span>
+                                <span class="badge border text-dark me-1">MySQL</span>
+                                <span class="badge border text-dark">Bootstrap</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <button type="button" class="btn btn-primary btn-sm rounded-pill px-3 fw-medium"
+                                    onclick="openProjectModal('perpustakaan')">
+                                    Detail Proyek <i class="bi bi-arrow-up-right ms-1"></i>
+                                </button>
+                                <a href="https://github.com/bleedzy/Perpustakaan-Digital" target="_blank" rel="noopener"
+                                    class="btn btn-outline-dark btn-sm rounded-circle github-icon-btn"
+                                    title="Lihat Source Code di GitHub">
+                                    <i class="bi bi-github"></i>
+                                </a>
                             </div>
                         </div>
                     </div>
                 </div>
 
+                <!-- PROJECT 2: KASIR -->
                 <div class="col-md-6 col-lg-4">
                     <div class="card project-card h-100 shadow-sm">
-                        <img src="https://placehold.co/400x250/dc3545/white?text=Buku+Tamu" class="card-img-top"
-                            alt="Aplikasi Buku Tamu (CRUD)" />
+                        <div class="project-img-wrapper" onclick="openProjectModal('kasir')">
+                            <img src="https://placehold.co/600x360/198754/white?text=Aplikasi+Kasir"
+                                class="card-img-top" alt="Aplikasi Kasir" />
+                        </div>
                         <div class="card-body d-flex flex-column">
-                            <h5 class="card-title fw-bold">Aplikasi Buku Tamu (CRUD)</h5>
-                            <p class="card-text text-muted flex-grow-1">
-                                Aplikasi manajemen data tamu yang dinamis dengan fitur Create,
-                                Read, Update, dan Delete terintegrasi langsung ke database.
+                            <small class="text-primary fw-semibold mb-1">Point of Sale (POS)</small>
+                            <h5 class="card-title fw-bold project-title-link" onclick="openProjectModal('kasir')">
+                                Aplikasi Kasir
+                            </h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                Sistem kasir berbasis web untuk pengelolaan data produk beserta foto, data pelanggan,
+                                pencatatan transaksi penjualan, dan rincian nota.
                             </p>
-                            <div class="mt-3">
-                                <span class="badge border text-dark me-1">PHP Native</span>
-                                <span class="badge border text-dark">MySQL</span>
+                            <div class="mt-2 mb-3">
+                                <span class="badge border text-dark me-1">CodeIgniter 3</span>
+                                <span class="badge border text-dark me-1">MySQL</span>
+                                <span class="badge border text-dark">Bootstrap</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <button type="button" class="btn btn-primary btn-sm rounded-pill px-3 fw-medium"
+                                    onclick="openProjectModal('kasir')">
+                                    Detail Proyek <i class="bi bi-arrow-up-right ms-1"></i>
+                                </button>
+                                <a href="https://github.com/bleedzy/Kasir" target="_blank" rel="noopener"
+                                    class="btn btn-outline-dark btn-sm rounded-circle github-icon-btn"
+                                    title="Lihat Source Code di GitHub">
+                                    <i class="bi bi-github"></i>
+                                </a>
                             </div>
                         </div>
                     </div>
                 </div>
 
+                <!-- PROJECT 3: KAS BUKU -->
                 <div class="col-md-6 col-lg-4">
                     <div class="card project-card h-100 shadow-sm">
-                        <img src="https://placehold.co/400x250/198754/white?text=Demografi" class="card-img-top"
-                            alt="Manajemen Data Demografi" />
+                        <div class="project-img-wrapper" onclick="openProjectModal('kasbuku')">
+                            <img src="https://placehold.co/600x360/0dcaf0/white?text=Kas+Buku" class="card-img-top"
+                                alt="Kas Buku" />
+                        </div>
                         <div class="card-body d-flex flex-column">
-                            <h5 class="card-title fw-bold">Manajemen Data Demografi</h5>
-                            <p class="card-text text-muted flex-grow-1">
-                                Sistem informasi untuk merekam, mengelola, dan menganalisis
-                                statistik data kependudukan sebuah wilayah secara efisien.
+                            <small class="text-primary fw-semibold mb-1">Financial Bookkeeping App</small>
+                            <h5 class="card-title fw-bold project-title-link" onclick="openProjectModal('kasbuku')">
+                                Kas Buku
+                            </h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                Aplikasi pembukuan kas untuk mencatat transaksi pemasukan, pengeluaran, rekap saldo
+                                akhir, serta cetak laporan dalam format PDF.
                             </p>
-                            <div class="mt-3">
-                                <span class="badge border text-dark">Web Development</span>
+                            <div class="mt-2 mb-3">
+                                <span class="badge border text-dark me-1">CodeIgniter 3</span>
+                                <span class="badge border text-dark me-1">MySQL</span>
+                                <span class="badge border text-dark">Chart.js</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <button type="button" class="btn btn-primary btn-sm rounded-pill px-3 fw-medium"
+                                    onclick="openProjectModal('kasbuku')">
+                                    Detail Proyek <i class="bi bi-arrow-up-right ms-1"></i>
+                                </button>
+                                <a href="https://github.com/bleedzy/Kas-Buku" target="_blank" rel="noopener"
+                                    class="btn btn-outline-dark btn-sm rounded-circle github-icon-btn"
+                                    title="Lihat Source Code di GitHub">
+                                    <i class="bi bi-github"></i>
+                                </a>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <!-- PROJECT 4: CONTENT MANAGEMENT SYSTEM (CMS) -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <div class="project-img-wrapper" onclick="openProjectModal('cms')">
+                            <img src="https://placehold.co/600x360/dc3545/white?text=Content+Management+System"
+                                class="card-img-top" alt="Content Management System" />
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <small class="text-primary fw-semibold mb-1">Multi-Role Web Platform</small>
+                            <h5 class="card-title fw-bold project-title-link" onclick="openProjectModal('cms')">
+                                Content Management System (CMS)
+                            </h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                Platform portal berita & konten dengan pembagian hak akses Admin dan Kontributor untuk
+                                mengelola artikel, galeri, carousel, dan kotak saran.
+                            </p>
+                            <div class="mt-2 mb-3">
+                                <span class="badge border text-dark me-1">CodeIgniter 3</span>
+                                <span class="badge border text-dark me-1">MySQL</span>
+                                <span class="badge border text-dark">Multi-Role</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <button type="button" class="btn btn-primary btn-sm rounded-pill px-3 fw-medium"
+                                    onclick="openProjectModal('cms')">
+                                    Detail Proyek <i class="bi bi-arrow-up-right ms-1"></i>
+                                </button>
+                                <a href="https://github.com/bleedzy/content-management-system" target="_blank"
+                                    rel="noopener" class="btn btn-outline-dark btn-sm rounded-circle github-icon-btn"
+                                    title="Lihat Source Code di GitHub">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 5: JIMPITAN -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <div class="project-img-wrapper" onclick="openProjectModal('jimpitan')">
+                            <img src="https://placehold.co/600x360/6f42c1/white?text=Sistem+Jimpitan"
+                                class="card-img-top" alt="Sistem Jimpitan" />
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <small class="text-primary fw-semibold mb-1">Community Finance App</small>
+                            <h5 class="card-title fw-bold project-title-link" onclick="openProjectModal('jimpitan')">
+                                Sistem Pencatatan Jimpitan
+                            </h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                Aplikasi web dengan dashboard admin untuk menginput setoran jimpitan warga dan memantau
+                                rekapitulasi pemasukan kas secara bulanan.
+                            </p>
+                            <div class="mt-2 mb-3">
+                                <span class="badge border text-dark me-1">CodeIgniter 3</span>
+                                <span class="badge border text-dark me-1">MySQL</span>
+                                <span class="badge border text-dark">Skydash UI</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <button type="button" class="btn btn-primary btn-sm rounded-pill px-3 fw-medium"
+                                    onclick="openProjectModal('jimpitan')">
+                                    Detail Proyek <i class="bi bi-arrow-up-right ms-1"></i>
+                                </button>
+                                <a href="https://github.com/bleedzy/Jimpitan" target="_blank" rel="noopener"
+                                    class="btn btn-outline-dark btn-sm rounded-circle github-icon-btn"
+                                    title="Lihat Source Code di GitHub">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="https://github.com/bleedzy" target="_blank" rel="noopener"
+                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-medium">
+                    <i class="bi bi-github me-2"></i>Lihat Semua Repositori di GitHub
+                </a>
             </div>
         </div>
-    </section> -->
+    </section>
 
-    <section id="kontak">
-        <div class="container">
+    <!-- KONTAK -->
+    <section id="contact" class="bg-dark text-white text-center py-5">
+        <div class="container py-4">
             <h2 class="section-title text-white mb-4">Hubungi Saya</h2>
             <p class="mb-5 text-light opacity-75">
                 Punya proyek menarik atau sekadar ingin berdiskusi? Mari terhubung
                 melalui platform di bawah ini!
             </p>
 
-            <div class="d-flex justify-content-center">
+            <div class="d-flex justify-content-center flex-wrap gap-3">
+                <a href="https://github.com/bleedzy" target="_blank" rel="noopener" class="social-btn" title="GitHub">
+                    <i class="bi bi-github"></i>
+                </a>
+
                 <a href="mailto:firstaadiwidjaya@gmail.com" class="social-btn" title="Email">
                     <i class="bi bi-envelope-fill"></i>
                 </a>
 
-                <a href="https://wa.me/6285842146097" target="_blank" class="social-btn" title="WhatsApp">
+                <a href="https://wa.me/6285842146097" target="_blank" rel="noopener" class="social-btn"
+                    title="WhatsApp">
                     <i class="bi bi-whatsapp"></i>
-                </a>
-
-                <a href="#" target="_blank" class="social-btn" title="LinkedIn">
-                    <i class="bi bi-linkedin"></i>
                 </a>
             </div>
         </div>
     </section>
 
+    <!-- FOOTER -->
     <footer class="bg-black text-white text-center py-4">
         <div class="container">
             <p class="mb-0 text-white-50">
@@ -234,7 +391,177 @@
         </div>
     </footer>
 
+    <!-- MODAL DETAIL PROJECT -->
+    <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-labelledby="modalProjectTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content border-0 rounded-4 shadow">
+                <div class="modal-header border-bottom px-4 py-3">
+                    <div>
+                        <span id="modalProjectCategory" class="text-primary fw-semibold small d-block"></span>
+                        <h5 class="modal-title fw-bold mb-0" id="modalProjectTitle">Judul Proyek</h5>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <img id="modalProjectImage" src="" alt="Preview Proyek"
+                        class="w-100 rounded-3 border mb-4 modal-preview-img" />
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3 h-100">
+                                <h6 class="fw-bold text-primary small text-uppercase mb-2">
+                                    <i class="bi bi-exclamation-circle me-1"></i> Latar Belakang
+                                </h6>
+                                <p id="modalProjectProblem" class="mb-0 small text-secondary"></p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3 h-100">
+                                <h6 class="fw-bold text-success small text-uppercase mb-2">
+                                    <i class="bi bi-check-circle me-1"></i> Solusi yang Dibangun
+                                </h6>
+                                <p id="modalProjectSolution" class="mb-0 small text-secondary"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h6 class="fw-bold small text-uppercase text-muted mb-2">Fitur Utama</h6>
+                    <ul id="modalProjectFeatures" class="small text-dark mb-4"></ul>
+
+                    <h6 class="fw-bold small text-uppercase text-muted mb-2">Teknologi yang Digunakan</h6>
+                    <div id="modalProjectTech" class="d-flex flex-wrap gap-2"></div>
+                </div>
+                <div class="modal-footer border-top px-4 py-3 justify-content-between">
+                    <button type="button" class="btn btn-light rounded-pill px-4" data-bs-dismiss="modal">Tutup</button>
+                    <div class="d-flex gap-2">
+                        <a id="modalProjectDemo" href="#" target="_blank" rel="noopener"
+                            class="btn btn-outline-primary rounded-pill px-4">
+                            <i class="bi bi-box-arrow-up-right me-1"></i> Live Demo
+                        </a>
+                        <a id="modalProjectGithub" href="#" target="_blank" rel="noopener"
+                            class="btn btn-primary rounded-pill px-4">
+                            <i class="bi bi-github me-1"></i> Source Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const projectDetails = {
+            perpustakaan: {
+                category: "Web Information System",
+                title: "Perpustakaan Digital",
+                image: "https://placehold.co/600x360/0d6efd/white?text=Perpustakaan+Digital",
+                problem: "Pengelolaan koleksi buku, data anggota, dan pencatatan peminjaman secara manual menyulitkan pelacakan riwayat pinjam maupun ketersediaan buku.",
+                solution: "Membangun sistem informasi perpustakaan berbasis CodeIgniter 3 yang memisahkan pengelolaan katalog buku, kategori, koleksi pribadi anggota, dan transaksi peminjaman.",
+                features: [
+                    "Autentikasi dengan halaman login dan registrasi anggota, serta tiga level akses: admin, petugas, dan peminjam",
+                    "Manajemen data master buku (termasuk stok dan status ketersediaan), kategori buku, serta pengguna",
+                    "Fitur koleksi buku pribadi dan transaksi peminjaman multi-buku dengan kode peminjaman"
+                ],
+                tech: ["CodeIgniter 3", "MySQL", "Bootstrap", "PHP"],
+                githubUrl: "https://github.com/bleedzy/Perpustakaan-Digital",
+                demoUrl: ""
+            },
+            kasir: {
+                category: "Point of Sale (POS)",
+                title: "Aplikasi Kasir",
+                image: "https://placehold.co/600x360/198754/white?text=Aplikasi+Kasir",
+                problem: "Pencatatan transaksi penjualan, data pelanggan, dan rincian nota secara manual lambat saat melayani pembeli dan menyulitkan rekapitulasi.",
+                solution: "Mengembangkan aplikasi Point of Sale (POS) berbasis CodeIgniter 3 yang menghubungkan data produk, pelanggan, dan transaksi penjualan dalam satu dashboard.",
+                features: [
+                    "Manajemen data produk (kode, nama, stok, harga) dengan stok yang berkurang otomatis saat transaksi",
+                    "Pengelolaan data pelanggan serta multi-user dengan level Admin dan Kasir, lengkap dengan foto profil pengguna",
+                    "Pencatatan transaksi penjualan beserta detail nota, dan ringkasan omzet harian serta bulanan di dashboard"
+                ],
+                tech: ["CodeIgniter 3", "MySQL", "Bootstrap", "PHP"],
+                githubUrl: "https://github.com/bleedzy/Kasir",
+                demoUrl: ""
+            },
+            kasbuku: {
+                category: "Financial Bookkeeping App",
+                title: "Kas Buku",
+                image: "https://placehold.co/600x360/0dcaf0/white?text=Kas+Buku",
+                problem: "Pembukuan kas masuk dan kas keluar secara konvensional menyulitkan perhitungan saldo akhir serta pembuatan laporan keuangan siap cetak.",
+                solution: "Merancang aplikasi pembukuan kas berbasis CodeIgniter 3 yang mencatat transaksi pemasukan dan pengeluaran secara terpisah dengan fitur cetak laporan yang dapat disimpan sebagai PDF.",
+                features: [
+                    "Pencatatan dan pengelolaan transaksi pemasukan serta pengeluaran secara terpisah, dengan level pengguna Admin dan User",
+                    "Dashboard ringkasan total pemasukan, total pengeluaran, dan saldo akhir, beserta daftar transaksi hari ini",
+                    "Cetak laporan pemasukan, pengeluaran, dan saldo akhir per rentang tanggal (dapat disimpan sebagai PDF), dengan saldo akhir yang memperhitungkan saldo sebelum periode"
+                ],
+                tech: ["CodeIgniter 3", "MySQL", "Bootstrap", "Simple-DataTables"],
+                githubUrl: "https://github.com/bleedzy/Kas-Buku",
+                demoUrl: ""
+            },
+            cms: {
+                category: "Multi-Role Web Platform",
+                title: "Content Management System (CMS)",
+                image: "https://placehold.co/600x360/dc3545/white?text=Content+Management+System",
+                problem: "Pengelolaan portal informasi membutuhkan alur kolaborasi penulis konten dan administrator tanpa mengubah kode sumber halaman publik.",
+                solution: "Membangun CMS berbasis CodeIgniter 3 dengan pembagian peran Admin dan Kontributor untuk mengelola konten, galeri, carousel, kategori, serta interaksi pengunjung.",
+                features: [
+                    "Sistem multi-role dengan dashboard khusus untuk Admin dan Kontributor",
+                    "Manajemen konten artikel, kategori, galeri foto, banner carousel, dan konfigurasi situs",
+                    "Halaman publik dengan fitur pencarian artikel, filter kategori, dan formulir kotak saran"
+                ],
+                tech: ["CodeIgniter 3", "MySQL", "Bootstrap", "Multi-Role Auth"],
+                githubUrl: "https://github.com/bleedzy/content-management-system",
+                demoUrl: ""
+            },
+            jimpitan: {
+                category: "Community Finance App",
+                title: "Sistem Pencatatan Jimpitan",
+                image: "https://placehold.co/600x360/6f42c1/white?text=Sistem+Jimpitan",
+                problem: "Pencatatan setoran rutin jimpitan warga pada buku catatan lapangan berisiko tercecer dan membutuhkan waktu saat merekap laporan bulanan.",
+                solution: "Membuat aplikasi pencatatan jimpitan berbasis CodeIgniter 3 dengan antarmuka dashboard Skydash untuk mencatat status jimpitan harian tiap warga dan merekapnya per bulan.",
+                features: [
+                    "Formulir pencatatan status jimpitan harian per warga (ada/kosong) beserta nama pengambil",
+                    "Rekapitulasi bulanan berbentuk tabel nama warga per tanggal, dengan pilihan bulan yang bisa dicek",
+                    "Dashboard bulan berjalan dengan total uang harian yang dihitung otomatis dari jumlah jimpitan yang terkumpul"
+                ],
+                tech: ["CodeIgniter 3", "MySQL", "Bootstrap", "Skydash UI"],
+                githubUrl: "https://github.com/bleedzy/Jimpitan",
+                demoUrl: ""
+            }
+        };
+
+        function openProjectModal(key) {
+            const p = projectDetails[key];
+            if (!p) return;
+
+            document.getElementById("modalProjectCategory").textContent = p.category;
+            document.getElementById("modalProjectTitle").textContent = p.title;
+            document.getElementById("modalProjectImage").src = p.image;
+            document.getElementById("modalProjectProblem").textContent = p.problem;
+            document.getElementById("modalProjectSolution").textContent = p.solution;
+
+            const featuresList = document.getElementById("modalProjectFeatures");
+            featuresList.innerHTML = p.features.map(f => `<li class="mb-1">${f}</li>`).join("");
+
+            const techContainer = document.getElementById("modalProjectTech");
+            techContainer.innerHTML = p.tech
+                .map(t => `<span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill">${t}</span>`)
+                .join("");
+
+            document.getElementById("modalProjectGithub").href = p.githubUrl;
+
+            const demoBtn = document.getElementById("modalProjectDemo");
+            if (p.demoUrl && p.demoUrl.trim() !== "") {
+                demoBtn.href = p.demoUrl;
+                demoBtn.classList.remove("d-none");
+            } else {
+                demoBtn.classList.add("d-none");
+            }
+
+            const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById("projectDetailModal"));
+            modal.show();
+        };
+    </script>
 </body>
 
 </html>
