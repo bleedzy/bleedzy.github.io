@@ -13,8 +13,6 @@ Berisi profil, perjalanan pendidikan, keahlian, serta proyek aplikasi web yang p
 ![Bootstrap](https://img.shields.io/badge/Bootstrap%205.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
-<img src="images/preview.png" alt="Pratinjau halaman utama portofolio" width="860">
-
 </div>
 
 ---
