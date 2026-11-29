@@ -46,7 +46,7 @@
     <!-- HERO / PROFIL -->
     <section id="profil">
         <div class="container">
-            <img src="images/user.jpg" alt="Firsta Adi Widjaya" class="profile-img" />
+            <img src="images/user.jpeg" alt="Firsta Adi Widjaya" class="profile-img" />
             <h1 class="display-4 fw-bold">Firsta Adi Widjaya</h1>
             <p class="hero-tagline">
                 Mahasiswa Informatika | Software Developer | Antusias Fotografi & Videografi
@@ -135,9 +135,6 @@
                 <span class="badge bg-info rounded-pill skill-badge text-dark px-4 py-3 fs-6">
                     <i class="bi bi-database me-1"></i> MySQL
                 </span>
-                <span class="badge bg-success rounded-pill skill-badge text-white px-4 py-3 fs-6">
-                    <i class="bi bi-hexagon me-1"></i> Node.js & Vite
-                </span>
                 <span class="badge bg-warning rounded-pill skill-badge text-dark px-4 py-3 fs-6">
                     <i class="bi bi-filetype-html me-1"></i> HTML/CSS (Bootstrap)
                 </span>
@@ -169,7 +166,7 @@
                 <div class="col-md-6 col-lg-4">
                     <div class="card project-card h-100 shadow-sm">
                         <div class="project-img-wrapper" onclick="openProjectModal('perpustakaan')">
-                            <img src="https://placehold.co/600x360/0d6efd/white?text=Perpustakaan+Digital"
+                            <img src="images/perpustakaan.png"
                                 class="card-img-top" alt="Perpustakaan Digital" />
                         </div>
                         <div class="card-body d-flex flex-column">
@@ -206,7 +203,7 @@
                 <div class="col-md-6 col-lg-4">
                     <div class="card project-card h-100 shadow-sm">
                         <div class="project-img-wrapper" onclick="openProjectModal('kasir')">
-                            <img src="https://placehold.co/600x360/198754/white?text=Aplikasi+Kasir"
+                            <img src="images/kasir.png"
                                 class="card-img-top" alt="Aplikasi Kasir" />
                         </div>
                         <div class="card-body d-flex flex-column">
@@ -242,7 +239,7 @@
                 <div class="col-md-6 col-lg-4">
                     <div class="card project-card h-100 shadow-sm">
                         <div class="project-img-wrapper" onclick="openProjectModal('kasbuku')">
-                            <img src="https://placehold.co/600x360/0dcaf0/white?text=Kas+Buku" class="card-img-top"
+                            <img src="images/kasbuku.png" class="card-img-top"
                                 alt="Kas Buku" />
                         </div>
                         <div class="card-body d-flex flex-column">
@@ -278,8 +275,7 @@
                 <div class="col-md-6 col-lg-4">
                     <div class="card project-card h-100 shadow-sm">
                         <div class="project-img-wrapper" onclick="openProjectModal('cms')">
-                            <img src="https://placehold.co/600x360/dc3545/white?text=Content+Management+System"
-                                class="card-img-top" alt="Content Management System" />
+                            <img src="images/cms.png" class="card-img-top" alt="Content Management System" />
                         </div>
                         <div class="card-body d-flex flex-column">
                             <small class="text-primary fw-semibold mb-1">Multi-Role Web Platform</small>
@@ -314,8 +310,7 @@
                 <div class="col-md-6 col-lg-4">
                     <div class="card project-card h-100 shadow-sm">
                         <div class="project-img-wrapper" onclick="openProjectModal('jimpitan')">
-                            <img src="https://placehold.co/600x360/6f42c1/white?text=Sistem+Jimpitan"
-                                class="card-img-top" alt="Sistem Jimpitan" />
+                            <img src="images/jimpitan.png" class="card-img-top" alt="Sistem Jimpitan" />
                         </div>
                         <div class="card-body d-flex flex-column">
                             <small class="text-primary fw-semibold mb-1">Community Finance App</small>
@@ -456,7 +451,7 @@
             perpustakaan: {
                 category: "Web Information System",
                 title: "Perpustakaan Digital",
-                image: "https://placehold.co/600x360/0d6efd/white?text=Perpustakaan+Digital",
+                image: "images/perpustakaan.png",
                 problem: "Pengelolaan koleksi buku, data anggota, dan pencatatan peminjaman secara manual menyulitkan pelacakan riwayat pinjam maupun ketersediaan buku.",
                 solution: "Membangun sistem informasi perpustakaan berbasis CodeIgniter 3 yang memisahkan pengelolaan katalog buku, kategori, koleksi pribadi anggota, dan transaksi peminjaman.",
                 features: [
@@ -471,7 +466,7 @@
             kasir: {
                 category: "Point of Sale (POS)",
                 title: "Aplikasi Kasir",
-                image: "https://placehold.co/600x360/198754/white?text=Aplikasi+Kasir",
+                image: "images/kasir.png",
                 problem: "Pencatatan transaksi penjualan, data pelanggan, dan rincian nota secara manual lambat saat melayani pembeli dan menyulitkan rekapitulasi.",
                 solution: "Mengembangkan aplikasi Point of Sale (POS) berbasis CodeIgniter 3 yang menghubungkan data produk, pelanggan, dan transaksi penjualan dalam satu dashboard.",
                 features: [
@@ -486,7 +481,7 @@
             kasbuku: {
                 category: "Financial Bookkeeping App",
                 title: "Kas Buku",
-                image: "https://placehold.co/600x360/0dcaf0/white?text=Kas+Buku",
+                image: "images/kasbuku.png",
                 problem: "Pembukuan kas masuk dan kas keluar secara konvensional menyulitkan perhitungan saldo akhir serta pembuatan laporan keuangan siap cetak.",
                 solution: "Merancang aplikasi pembukuan kas berbasis CodeIgniter 3 yang mencatat transaksi pemasukan dan pengeluaran secara terpisah dengan fitur cetak laporan yang dapat disimpan sebagai PDF.",
                 features: [
@@ -501,7 +496,7 @@
             cms: {
                 category: "Multi-Role Web Platform",
                 title: "Content Management System (CMS)",
-                image: "https://placehold.co/600x360/dc3545/white?text=Content+Management+System",
+                image: "images/cms.png",
                 problem: "Pengelolaan portal informasi membutuhkan alur kolaborasi penulis konten dan administrator tanpa mengubah kode sumber halaman publik.",
                 solution: "Membangun CMS berbasis CodeIgniter 3 dengan pembagian peran Admin dan Kontributor untuk mengelola konten, galeri, carousel, kategori, serta interaksi pengunjung.",
                 features: [
@@ -516,7 +511,7 @@
             jimpitan: {
                 category: "Community Finance App",
                 title: "Sistem Pencatatan Jimpitan",
-                image: "https://placehold.co/600x360/6f42c1/white?text=Sistem+Jimpitan",
+                image: "images/jimpitan.png",
                 problem: "Pencatatan setoran rutin jimpitan warga pada buku catatan lapangan berisiko tercecer dan membutuhkan waktu saat merekap laporan bulanan.",
                 solution: "Membuat aplikasi pencatatan jimpitan berbasis CodeIgniter 3 dengan antarmuka dashboard Skydash untuk mencatat status jimpitan harian tiap warga dan merekapnya per bulan.",
                 features: [
